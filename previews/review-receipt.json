@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.010830000042915344,
+      0.024450000375509262,
+      0.018079999834299088
+    ],
+    "bounds_min": [
+      -0.010830000042915344,
+      0.0,
+      -0.013980000279843807
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.06458409130573273,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.012225000187754631,
+      0.00204999977722764
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 1,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.06458409130573273,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 6080,
+    "vertex_count": 3116,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 105536,
+    "path": "\\\\?\\C:\\github\\eco-intent\\myrmecia-gulosa\\dist\\myrmecia-gulosa.10d",
+    "sha256": "fa81b1632868f11436879787e2031adfb26b82b1ace6da716ab814a3887dfe86"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 151514,
+      "camera_distance_applied": 0.06458409130573273,
+      "camera_distance_requested": 0.06458409130573273,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.012225000187754631,
+        0.00204999977722764
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "38a9425e7736f67b482b20c7ab6cce134b8a04bb4f4ac8351f5ebca74e916d89",
+      "width": 2048
+    },
+    {
+      "bytes": 134856,
+      "camera_distance_applied": 0.06458409130573273,
+      "camera_distance_requested": 0.06458409130573273,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.012225000187754631,
+        0.00204999977722764
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "6be5a52682a27b21f572208dd44452d148e26d7bcb23d11a0f4d4138424a1ef3",
+      "width": 2048
+    },
+    {
+      "bytes": 134541,
+      "camera_distance_applied": 0.06458409130573273,
+      "camera_distance_requested": 0.06458409130573273,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.012225000187754631,
+        0.00204999977722764
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "1a9bf9d69a400c931f51acaba426c1ba7e7ed3d8442f642e220c663068c9c712",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-17",
+  "slug": "myrmecia-gulosa",
+  "inspected_by_generator": false
+}

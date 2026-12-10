@@ -1,0 +1,21 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/myrmecia-gulosa> a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Myrmecia gulosa" ;
+    dwc:vernacularName "Red bull ant" ;
+    dwc:family "Formicidae" ;
+    dwc:order "Hymenoptera" ;
+    ecopunk:adultBodyLengthM "0.022"^^xsd:double ;
+    ecopunk:adultMassKg "0.00015"^^xsd:double ;
+    ecopunk:bodyPlan "hexapod" ;
+    ecopunk:note "red head and mesosoma, black gaster, long toothed mandibles. Dimensions are published handbook midpoints for rigging, not a survey of a private site. Observation is non-violent." .
+
+<https://ecopunk.org/entity/taxa/myrmecia-gulosa> ecopunk:hasAffordance <https://ecopunk.org/entity/taxa/myrmecia-gulosa#trigger_buzz_pollination> ,
+    <https://ecopunk.org/entity/taxa/myrmecia-gulosa#trigger_myrmecochory_seed_carry> ,
+    <https://ecopunk.org/entity/taxa/myrmecia-gulosa#trigger_eucalypt_canopy_alighting> ,
+    <https://ecopunk.org/entity/taxa/myrmecia-gulosa#trigger_nonviolent_alert_retreat> .
+<https://ecopunk.org/entity/taxa/myrmecia-gulosa> ecopunk:hasSocket <https://ecopunk.org/entity/taxa/myrmecia-gulosa#socket_tarsus_ground> ,
+    <https://ecopunk.org/entity/taxa/myrmecia-gulosa#socket_mandible_carry> ,
+    <https://ecopunk.org/entity/taxa/myrmecia-gulosa#socket_perch> .
