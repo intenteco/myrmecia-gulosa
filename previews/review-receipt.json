@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 105536,
-    "path": "\\\\?\\C:\\github\\eco-intent\\myrmecia-gulosa\\dist\\myrmecia-gulosa.10d",
+    "path": "\\/?/<workspace>/eco-intent/myrmecia-gulosa/dist/myrmecia-gulosa.10d",
     "sha256": "fa81b1632868f11436879787e2031adfb26b82b1ace6da716ab814a3887dfe86"
   },
   "textures": {
