@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1481600,
-    "path": "\\\\?\\C:\\github\\eco-intent\\myrmecia-gulosa\\dist\\myrmecia-gulosa-pbr.10d",
+    "path": "myrmecia-gulosa/dist/myrmecia-gulosa-pbr.10d",
     "sha256": "c756c3c3701b6d6db620ec58b520758e50cfb9e37eae7b795bd87f71229b5919"
   },
   "textures": {
     "asset_key": "outputs/myrmecia-gulosa-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\myrmecia-gulosa\\dist\\myrmecia-gulosa.hmc",
+    "hmc_path": "myrmecia-gulosa/dist/myrmecia-gulosa.hmc",
     "hmc_sha256": "b65b1ada3cea6603ba3ffd31f187ba6cb389bc54240f784d6e75331d8ac2c818",
     "requested": 2,
     "resident": 2
